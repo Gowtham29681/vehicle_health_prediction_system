@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Vehicle Health Monitoring (GCN)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Chart.js (optional graphs) -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <!-- 🔹 Header -->
+    <header>
+        <h1>🚗 Vehicle Health Monitoring System</h1>
+        <p>Graph Convolutional Network (GCN) Based Prediction</p>
+    </header>
+
+    <!-- 🔹 Upload Section -->
+    <section class="upload-section">
+        <h2>Upload Vehicle Sensor Data (CSV)</h2>
+
+        <input type="file" id="fileInput" accept=".csv">
+        <button onclick="uploadFile()">Predict Health</button>
+
+        <p id="statusMessage"></p>
+    </section>
+
+    <!-- 🔹 Result Section -->
+    <section class="result-section">
+        <h2>Prediction Result</h2>
+
+        <div class="result-card">
+            <p><strong>Status:</strong> <span id="prediction">--</span></p>
+            <p><strong>Class:</strong> <span id="class">--</span></p>
+            <p><strong>Confidence:</strong> <span id="confidence">--</span></p>
+        </div>
+
+        <!-- Gauge -->
+        <canvas id="gaugeCanvas" width="300" height="150"></canvas>
+    </section>
+
+    <!-- 🔹 History Section -->
+    <section class="history-section">
+        <h2>Prediction History</h2>
+
+        <button onclick="loadHistory()">Load History</button>
+
+        <table id="historyTable">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Status</th>
+                    <th>Class</th>
+                    <th>Confidence</th>
+                    <th>Timestamp</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </section>
+
+    <!-- 🔹 Optional Chart -->
+    <section class="chart-section">
+        <h2>Confidence Chart</h2>
+        <canvas id="chartCanvas"></canvas>
+    </section>
+
+    <!-- JS Files -->
+    <script src="js/main.js"></script>
+    <script src="js/gauge.js"></script>
+    <script src="js/chart.js"></script>
+
+</body>
+</html>

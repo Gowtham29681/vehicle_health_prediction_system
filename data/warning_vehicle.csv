@@ -1,0 +1,4 @@
+rpm_mean,speed_mean,engine_temp_mean,vibration_mean,fuel_level_mean,oil_pressure_mean,throttle_mean,load_mean,intake_temp_mean,maf_mean,short_term_fuel_trim_mean,long_term_fuel_trim_mean,timing_advance_mean,oxygen_sensor_mean,engine_runtime_mean,ambient_temp_mean,barometric_pressure_mean,battery_voltage_mean,gear_position_mean,acceleration_mean,brake_pressure_mean,steering_angle_mean,road_gradient_mean,driver_behavior_score,breakdown_label
+1800,65,95,0.75,45,22,35,70,40,3.5,3.0,2.5,12,1.0,130,32,100,12.3,3,0.7,25,7,4,65,1
+1850,68,96,0.80,43,21,36,72,42,3.6,3.2,2.7,13,1.1,135,33,99,12.2,4,0.8,26,8,5,60,1
+1900,70,97,0.85,40,20,38,75,45,3.8,3.5,3.0,14,1.2,140,34,98,12.1,4,0.9,28,9,6,55,1
